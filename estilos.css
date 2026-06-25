@@ -1,0 +1,203 @@
+/* STREAMING_CHUNK: Configurando la estructura global y el fondo... */
+/* ==========================================
+ESTILOS GENERALES Y PALETA DE COLORES
+========================================== */
+html, body {
+margin: 0;
+padding: 0;
+width: 100%;
+height: auto !important;
+min-height: 100vh;
+overflow-y: auto !important;
+overflow-x: hidden;
+background-color: #f4f6f9;
+/* Fondo gris claro profesional */
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+display: flex;
+justify-content: center;
+align-items: flex-start;
+box-sizing: border-box;
+}
+
+/* STREAMING_CHUNK: Estilizando el contenedor de la tarjeta principal... */
+/* Contenedor Principal de la Tarjeta */
+.tarjeta-principal {
+background-color: #ffffff; /* Tarjeta blanca impecable */
+width: 100%;
+max-width: 450px;
+margin: 20px auto;
+border-radius: 16px;
+box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+padding: 24px;
+box-sizing: border-box;
+
+display: flex;
+flex-direction: column;
+gap: 20px;
+}
+
+/* STREAMING_CHUNK: Diseñando el encabezado y logo corporativo... */
+/* ==========================================
+CABECERA (Identidad y Logo)
+========================================== */
+.tarjeta-encabezado {
+text-align: center;
+padding-bottom: 15px;
+border-bottom: 2px solid #f0f0f0;
+}
+
+.logo-container {
+width: 90px;
+height: 90px;
+margin: 0 auto 12px auto;
+border-radius: 50%;
+overflow: hidden;
+background-color: #f9f9f9;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+.logo-container img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+}
+
+.tarjeta-encabezado h1 {
+font-size: 1.4rem;
+color: #1a1a1a;
+margin: 5px 0;
+font-weight: 700;
+line-height: 1.2;
+}
+
+.profesion-subtítulo {
+font-size: 0.95rem;
+color: #e6b800; /* Amarillo corporativo de ingeniería */
+font-weight: 600;
+text-transform: uppercase;
+letter-spacing: 1px;
+margin: 5px 0 0 0;
+}
+
+/* STREAMING_CHUNK: Diseñando la sección de servicios... */
+/* ==========================================
+SECCIÓN DE SERVICIOS DINÁMICOS
+========================================== */
+.servicios-seccion {
+display: flex;
+flex-direction: column;
+gap: 12px;
+}
+
+.servicios-titulo {
+font-size: 1.1rem;
+color: #1a1a1a;
+text-transform: uppercase;
+letter-spacing: 0.5px;
+border-left: 4px solid #ffcc00;
+padding-left: 10px;
+margin: 0 0 10px 0;
+font-weight: 700;
+}
+
+.servicios-container {
+display: flex;
+flex-direction: column;
+gap: 12px;
+}
+
+/* Tarjeta de Servicio Dinámica */
+.tarjeta-servicio {
+background-color: #fdfdfd;
+border: 1px solid #eaeaea;
+border-radius: 10px;
+padding: 14px;
+display: flex;
+align-items: flex-start;
+gap: 12px;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.02);
+transition: transform 0.2s ease, border-color 0.2s ease;
+box-sizing: border-box;
+}
+
+.tarjeta-servicio:hover {
+border-color: #ffcc00;
+}
+
+.servicio-icono {
+font-size: 2rem;
+display: flex;
+align-items: center;
+justify-content: center;
+min-width: 44px;
+height: 44px;
+background: #fffcf0;
+border-radius: 8px;
+border: 1px solid #fef5d1;
+}
+
+.servicio-info {
+flex-grow: 1;
+width: 100%;
+}
+
+.servicio-titulo-texto {
+margin: 0 0 4px 0;
+font-size: 1.05rem;
+color: #1a1a1a;
+font-weight: 700;
+}
+
+.servicio-descripcion-texto {
+margin: 0;
+font-size: 0.88rem;
+color: #666;
+line-height: 1.35;
+}
+
+/* STREAMING_CHUNK: Creando efectos de transición para el acordeón... */
+/* ==========================================
+ESTILOS DE MENÚS DESPLEGABLES (ACORDEÓN)
+========================================== */
+.servicio-desplegable {
+width: 100%;
+}
+
+.servicio-desplegable summary {
+list-style: none;
+outline: none;
+cursor: pointer;
+width: 100%;
+}
+
+.servicio-desplegable summary::-webkit-details-marker {
+display: none;
+}
+
+.summary-wrapper {
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 8px;
+width: 100%;
+}
+
+.flecha-desplegable {
+color: #ffcc00;
+font-weight: bold;
+font-size: 0.75rem;
+transition: transform 0.3s ease;
+user-select: none;
+display: inline-block;
+}
+
+.servicio-desplegable[open] .flecha-desplegable {
+transform: rotate(180deg);
+}
+
+.lista-desplegable-items {
+margin: 10px 0 0 0;
+padding-left: 1}

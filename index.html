@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarjeta de Presentación - Carmelo Chávez</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="tarjeta-principal">
+        
+        <!-- ENCABEZADO: Foto, Nombre y Profesión -->
+        <div class="tarjeta-encabezado">
+            <div class="logo-container">
+                <img src="img/logocarmelo.png" alt="Logo Carmelo Chávez" id="logo-carmelo" onerror="this.src='https://placehold.co/90/white/e6b800?text=C'">
+            </div>
+            <h1 id="nombre-usuario">Cargando nombre...</h1>
+            <p id="profesion-usuario" class="profesion-subtítulo">Cargando profesión...</p>
+        </div>
+
+        <!-- SECCIÓN: Servicios Profesionales Dinámicos -->
+        <section class="servicios-seccion">
+            <h2 class="servicios-titulo">Servicios Profesionales</h2>
+            <div id="contenedor-servicios" class="servicios-container">
+                <div style="text-align: center; color: #888; font-size: 0.9rem; padding: 10px;">Iniciando componentes...</div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: Video de Presentación Interactiva -->
+        <section class="video-seccion">
+            <h2 class="servicios-titulo">VIDEO DE PRESENTACIÓN</h2>
+            <div class="video-contenedor" style="position: relative; background: #111; border-radius: 12px; overflow: hidden; height: 250px; min-height: 250px; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+                <iframe src="crear_video.html?embed=true" id="iframe-video" title="Presentación Profesional Interactiva" frameborder="0" scrolling="no" allow="autoplay; fullscreen" allowfullscreen style="width: 100%; height: 100%; border: none; display: block; background: #111; overflow: hidden;"></iframe>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: Botones de Contacto Rápido -->
+        <div class="contacto-container">
+            <a id="enlace-whatsapp" href="#" class="btn-contacto btn-whatsapp" target="_blank">WhatsApp</a>
+            <a id="enlace-correo" href="#" class="btn-contacto btn-email">Correo</a>
+            <a id="enlace-instagram" href="#" class="btn-contacto btn-email" target="_blank">Instagram</a>
+            <a id="enlace-telefono" href="#" class="btn-contacto btn-telefono">Llamar</a>
+        </div>
+
+    </div>
+
+    <!-- 1. Enlace al archivo de lógica JavaScript para la inyección de datos normal -->
+    <script src="script.js"></script>
+
+    <!-- 2. SISTEMA FAIL-SAFE DE EMERGENCIA (Se activa si el navegador bloquea el JSON local) -->
+    <script>
+        setTimeout(() => {
+            if (!window.tarjetaCargada) {
+                console.warn("⚠️ Sistema Fail-Safe activado: Cargando datos de respaldo directamente desde el núcleo HTML.");
+                
+                const datosRespaldo = {
+                    "nombre": "Carmelo de Jesús Chávez Valiente",
+                    "profesion": "INGENIERO CIVIL",
+                    "whatsapp": "+573000000000",
+                    "correo": "ejemplo@correo.com",
+                    "telefono": "+573000000000",
+                    "instagram": "https://instagram.com",
+                    "servicios": [
+                        {
+                            "icono": "🏗️",
+                            "titulo": "Construcción",
+                            "descripcion": "Ejecución integral de obras civiles y proyectos estructurales.",
+                            "detalles": [
+                                "Obras residenciales y comerciales estructurales.",
+                                "Estructuras metálicas y de concreto reforzado.",
+                                "Pavimentación, vías urbanas e infraestructura.",
+                                "Remodelaciones, adecuaciones y ampliación de obra."
+                            ]
+                        },
+                        {
+                            "icono": "🏅",
+                            "titulo": "Reconocimiento",
+                            "descripcion": "Validación técnica y regularización de obras existentes.",
+                            "detalles": [
+                                "Levantamientos arquitectónicos y estructurales de precisión.",
+                                "Ensayos no destructivos y patología de la edificación.",
+                                "Declaratorias de fábrica y trámites de regularización legal.",
+                                "Estudios de vulnerabilidad sísmica de estructuras."
+                            ]
+                        },
+                        {
+                            "icono": "📊",
+                            "titulo": "Asesoría",
+                            "descripcion": "Planeación estratégica y optimización de recursos técnicos.",
+                            "detalles": [
+                                "Estudios de factibilidad técnica, económica y de suelos.",
+                                "Optimización avanzada de presupuestos de obra.",
+                                "Asesoría legal en normatividad sismo resistente vigente.",
+                                "Programación, control de tiempos y planeación de recursos."
+                            ]
+                        },
+                        {
+                            "icono": "🚧",
+                            "titulo": "INSPECCIÓN Y CONTROL",
+                            "descripcion": "Interventoría técnica rigurosa y supervisión en obra.",
+                            "detalles": [
+                                "Supervisión técnica independiente (STI) y de calidad.",
+                                "Interventoría integral de contratos de obras civiles.",
+                                "Auditorías en sitio e informes periódicos de avance.",
+                                "Ensayos de materiales, recepción y entrega de obra."
+                            ]
+                        }
+                    ]
+                };
+
+                const campoNombre = document.getElementById('nombre-usuario');
+                const campoProfesion = document.getElementById('profesion-usuario');
+                if (campoNombre) campoNombre.innerText = datosRespaldo.nombre;
+                if (campoProfesion) campoProfesion.innerText = datosRespaldo.profesion;
+
+                const btnWhatsapp = document.getElementById('enlace-whatsapp');
+                if (btnWhatsapp) btnWhatsapp.href = `https://wa.me/${datosRespaldo.whatsapp.replace(/\+/g, '')}`;
+
+                const btnCorreo = document.getElementById('enlace-correo');
+                if (btnCorreo) btnCorreo.href = `mailto:${datosRespaldo.correo}`;
+
+                const btnTelefono = document.getElementById('enlace-telefono');
+                if (btnTelefono) btnTelefono.href = `tel:${datosRespaldo.telefono}`;
+
+                const btnInstagram = document.getElementById('enlace-instagram');
+                if (btnInstagram) btnInstagram.href = datosRespaldo.instagram;
+
+                const contenedor = document.getElementById('contenedor-servicios');
+                if (contenedor) {
+                    contenedor.innerHTML = '';
+                    
+                    datosRespaldo.servicios.forEach(servicio => {
+                        const cajaServicio = document.createElement('div');
+                        cajaServicio.classList.add('tarjeta-servicio');
+
+                        let contenidoDescripcion = `
+                            <details class="servicio-desplegable">
+                                <summary>
+                                    <div class="summary-wrapper">
+                                        <p class="servicio-descripcion-texto">${servicio.descripcion}</p>
+                                        <span class="flecha-desplegable">▼</span>
+                                    </div>
+                                </summary>
+                                <ul class="lista-desplegable-items">
+                                    ${servicio.detalles.map(det => `<li>${det}</li>`).join('')}
+                                </ul>
+                            </details>
+                        `;
+
+                        cajaServicio.innerHTML = `
+                            <div class="servicio-icono">${servicio.icono}</div>
+                            <div class="servicio-info">
+                                <h3 class="servicio-titulo-texto">${servicio.titulo}</h3>
+                                ${contenidoDescripcion}
+                            </div>
+                        `;
+                        contenedor.appendChild(cajaServicio);
+                    });
+                }
+                window.tarjetaCargada = true;
+            }
+        }, 800);
+    </script>
+</body>
+</html>
