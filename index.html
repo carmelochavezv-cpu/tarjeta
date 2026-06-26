@@ -35,12 +35,12 @@
             </div>
         </section>
 
-        <!-- SECCIÓN: Botones de Contacto Rápido -->
+        <!-- SECCIÓN: Botones de Contacto Rápido con tus Datos Reales -->
         <div class="contacto-container">
-            <a id="enlace-whatsapp" href="#" class="btn-contacto btn-whatsapp" target="_blank">WhatsApp</a>
-            <a id="enlace-correo" href="#" class="btn-contacto btn-email">Correo</a>
-            <a id="enlace-instagram" href="#" class="btn-contacto btn-email" target="_blank">Instagram</a>
-            <a id="enlace-telefono" href="#" class="btn-contacto btn-telefono">Llamar</a>
+            <a id="enlace-whatsapp" href="https://wa.me/573122186322" class="btn-contacto btn-whatsapp" target="_blank">WhatsApp</a>
+            <a id="enlace-correo" href="mailto:carmelochavezv@gmail.com" class="btn-contacto btn-email">Correo</a>
+            <a id="enlace-instagram" href="https://instagram.com" class="btn-contacto btn-email" target="_blank">Instagram</a>
+            <a id="enlace-telefono" href="tel:+573122186322" class="btn-contacto btn-telefono">Llamar</a>
         </div>
 
     </div>
@@ -48,7 +48,7 @@
     <!-- 1. Enlace al archivo de lógica JavaScript para la carga asíncrona normal -->
     <script src="script.js"></script>
 
-    <!-- 2. SISTEMA FAIL-SAFE DE EMERGENCIA INTEGRADO -->
+    <!-- 2. SISTEMA FAIL-SAFE DE EMERGENCIA INTEGRADO (Limpios todos los errores de corte) -->
     <script>
         setTimeout(() => {
             // Si el script.js funcionó bien, habrá declarado window.tarjetaCargada como true
@@ -111,7 +111,7 @@
                     ]
                 };
 
-                // Renderizamos los textos principales
+                // Renderizamos los textos principales de forma segura
                 const campoNombre = document.getElementById('nombre-usuario');
                 const campoProfesion = document.getElementById('profesion-usuario');
                 if (campoNombre) campoNombre.innerText = datosRespaldo.nombre;
