@@ -1,13 +1,14 @@
+javascript:Lógica de la Tarjeta Actualizada:script.js
 document.addEventListener('DOMContentLoaded', () => {
     
-    // Datos internos de respaldo absoluto en caso de que falle la petición HTTP local
+    // DATOS DE RESPALDO COMPLETOS (Evita que la tarjeta se quede bloqueada localmente)
     const datosRespaldo = {
         "nombre": "Carmelo de Jesús Chávez Valiente",
         "profesion": "INGENIERO CIVIL",
         "rutalogo": "img/logocarmelo.png",
-        "whatsapp": "+573000000000",
-        "correo": "ejemplo@correo.com",
-        "telefono": "+573000000000",
+        "whatsapp": "+573122186322",
+        "correo": "carmelochavezv@gmail.com",
+        "telefono": "+573122186322",
         "instagram": "https://instagram.com",
         "servicios": [
             {
@@ -57,6 +58,7 @@ document.addEventListener('DOMContentLoaded', () => {
         ]
     };
 
+    // Función de dibujo seguro
     function renderizarTarjeta(datos) {
         const campoNombre = document.getElementById('nombre-usuario');
         const campoProfesion = document.getElementById('profesion-usuario');
@@ -133,17 +135,18 @@ document.addEventListener('DOMContentLoaded', () => {
         window.tarjetaCargada = true;
     }
 
+    // Intentamos cargar el archivo JSON
     fetch('tarjeta-datos.json')
         .then(respuesta => {
             if (!respuesta.ok) throw new Error('No se pudo leer el archivo JSON');
             return respuesta.json();
         })
         .then(datos => {
-            console.log('Datos cargados de forma dinámica desde JSON.');
+            console.log('Datos cargados de forma dinámica.');
             renderizarTarjeta(datos);
         })
         .catch(error => {
-            console.warn('Ejecutando auto-respaldo por bloqueo local o de CORS:', error.message);
+            console.warn('Ejecutando auto-respaldo de seguridad:', error.message);
             renderizarTarjeta(datosRespaldo);
         });
 });

@@ -45,21 +45,23 @@
 
     </div>
 
-    <!-- 1. Enlace al archivo de lógica JavaScript para la inyección de datos normal -->
+    <!-- 1. Enlace al archivo de lógica JavaScript para la carga asíncrona normal -->
     <script src="script.js"></script>
 
-    <!-- 2. SISTEMA FAIL-SAFE DE EMERGENCIA (Se activa si el navegador bloquea el JSON local) -->
+    <!-- 2. SISTEMA FAIL-SAFE DE EMERGENCIA INTEGRADO -->
     <script>
         setTimeout(() => {
+            // Si el script.js funcionó bien, habrá declarado window.tarjetaCargada como true
             if (!window.tarjetaCargada) {
                 console.warn("⚠️ Sistema Fail-Safe activado: Cargando datos de respaldo directamente desde el núcleo HTML.");
                 
                 const datosRespaldo = {
                     "nombre": "Carmelo de Jesús Chávez Valiente",
                     "profesion": "INGENIERO CIVIL",
-                    "whatsapp": "+573000000000",
-                    "correo": "ejemplo@correo.com",
-                    "telefono": "+573000000000",
+                    "rutalogo": "img/logocarmelo.png",
+                    "whatsapp": "+573122186322",
+                    "correo": "carmelochavezv@gmail.com",
+                    "telefono": "+573122186322",
                     "instagram": "https://instagram.com",
                     "servicios": [
                         {
@@ -109,11 +111,13 @@
                     ]
                 };
 
+                // Renderizamos los textos principales
                 const campoNombre = document.getElementById('nombre-usuario');
                 const campoProfesion = document.getElementById('profesion-usuario');
                 if (campoNombre) campoNombre.innerText = datosRespaldo.nombre;
                 if (campoProfesion) campoProfesion.innerText = datosRespaldo.profesion;
 
+                // Renderizamos los enlaces de contacto de forma segura
                 const btnWhatsapp = document.getElementById('enlace-whatsapp');
                 if (btnWhatsapp) btnWhatsapp.href = `https://wa.me/${datosRespaldo.whatsapp.replace(/\+/g, '')}`;
 
@@ -126,6 +130,7 @@
                 const btnInstagram = document.getElementById('enlace-instagram');
                 if (btnInstagram) btnInstagram.href = datosRespaldo.instagram;
 
+                // Renderizamos las cajitas de servicios dinámicos
                 const contenedor = document.getElementById('contenedor-servicios');
                 if (contenedor) {
                     contenedor.innerHTML = '';
@@ -134,19 +139,24 @@
                         const cajaServicio = document.createElement('div');
                         cajaServicio.classList.add('tarjeta-servicio');
 
-                        let contenidoDescripcion = `
-                            <details class="servicio-desplegable">
-                                <summary>
-                                    <div class="summary-wrapper">
-                                        <p class="servicio-descripcion-texto">${servicio.descripcion}</p>
-                                        <span class="flecha-desplegable">▼</span>
-                                    </div>
-                                </summary>
-                                <ul class="lista-desplegable-items">
-                                    ${servicio.detalles.map(det => `<li>${det}</li>`).join('')}
-                                </ul>
-                            </details>
-                        `;
+                        let contenidoDescripcion = '';
+                        if (servicio.detalles && Array.isArray(servicio.detalles)) {
+                            contenidoDescripcion = `
+                                <details class="servicio-desplegable">
+                                    <summary>
+                                        <div class="summary-wrapper">
+                                            <p class="servicio-descripcion-texto">${servicio.descripcion}</p>
+                                            <span class="flecha-desplegable">▼</span>
+                                        </div>
+                                    </summary>
+                                    <ul class="lista-desplegable-items">
+                                        ${servicio.detalles.map(det => `<li>${det}</li>`).join('')}
+                                    </ul>
+                                </details>
+                            `;
+                        } else {
+                            contenidoDescripcion = `<p class="servicio-descripcion-texto">${servicio.descripcion}</p>`;
+                        }
 
                         cajaServicio.innerHTML = `
                             <div class="servicio-icono">${servicio.icono}</div>
@@ -160,7 +170,7 @@
                 }
                 window.tarjetaCargada = true;
             }
-        }, 800);
+        }, 800); // Espera estratégica de 800ms
     </script>
 </body>
 </html>

@@ -1,55 +1,56 @@
+json:Base de Datos de la Tarjeta Actualizada:tarjeta-datos.json
 {
-"nombre": "Carmelo de Jesús Chávez Valiente",
-"profesion": "INGENIERO CIVIL",
-"rutalogo": "img/logocarmelo.png",
-"whatsapp": "+573000000000",
-"correo": "ejemplo@correo.com",
-"telefono": "+573000000000",
-"instagram": "https://instagram.com",
-"servicios": [
-{
-"icono": "🏗️",
-"titulo": "Construcción",
-"descripcion": "Ejecución integral de obras civiles y proyectos estructurales.",
-"detalles": [
-"Obras residenciales y comerciales estructurales.",
-"Estructuras metálicas y de concreto reforzado.",
-"Pavimentación, vías urbanas e infraestructura.",
-"Remodelaciones, adecuaciones y ampliación de obra."
-]
-},
-{
-"icono": "🏅",
-"titulo": "Reconocimiento",
-"descripcion": "Validación técnica y regularización de obras existentes.",
-"detalles": [
-"Levantamientos arquitectónicos y estructurales de precisión.",
-"Ensayos no destructivos y patología de la edificación.",
-"Declaratorias de fábrica y trámites de regularización legal.",
-"Estudios de vulnerabilidad sísmica de estructuras."
-]
-},
-{
-"icono": "📊",
-"titulo": "Asesoría",
-"descripcion": "Planeación estratégica y optimización de recursos técnicos.",
-"detalles": [
-"Estudios de factibilidad técnica, económica y de suelos.",
-"Optimización avanzada de presupuestos de obra.",
-"Asesoría legal en normatividad sismo resistente vigente.",
-"Programación, control de tiempos y planeación de recursos."
-]
-},
-{
-"icono": "🚧",
-"titulo": "INSPECCIÓN Y CONTROL",
-"descripcion": "Interventoría técnica rigurosa y supervisión en obra.",
-"detalles": [
-"Supervisión técnica independiente (STI) y de calidad.",
-"Interventoría integral de contratos de obras civiles.",
-"Auditorías en sitio e informes periódicos de avance.",
-"Ensayos de materiales, recepción y entrega de obra."
-]
-}
-]
+  "nombre": "Carmelo de Jesús Chávez Valiente",
+  "profesion": "INGENIERO CIVIL",
+  "rutalogo": "img/logocarmelo.png",
+  "whatsapp": "+573122186322",
+  "correo": "carmelochavezv@gmail.com",
+  "telefono": "+573122186322",
+  "instagram": "https://instagram.com",
+  "servicios": [
+    {
+      "icono": "🏗️",
+      "titulo": "Construcción",
+      "descripcion": "Ejecución integral de obras civiles y proyectos estructurales.",
+      "detalles": [
+        "Obras residenciales y comerciales estructurales.",
+        "Estructuras metálicas y de concreto reforzado.",
+        "Pavimentación, vías urbanas e infraestructura.",
+        "Remodelaciones, adecuaciones y ampliación de obra."
+      ]
+    },
+    {
+      "icono": "🏅",
+      "titulo": "Reconocimiento",
+      "descripcion": "Validación técnica y regularización de obras existentes.",
+      "detalles": [
+        "Levantamientos arquitectónicos y estructurales de precisión.",
+        "Ensayos no destructivos y patología de la edificación.",
+        "Declaratorias de fábrica y trámites de regularización legal.",
+        "Estudios de vulnerabilidad sísmica de estructuras."
+      ]
+    },
+    {
+      "icono": "📊",
+      "titulo": "Asesoría",
+      "descripcion": "Planeación estratégica y optimización de recursos técnicos.",
+      "detalles": [
+        "Estudios de factibilidad técnica, económica y de suelos.",
+        "Optimización avanzada de presupuestos de obra.",
+        "Asesoría legal en normatividad sismo resistente vigente.",
+        "Programación, control de tiempos y planeación de recursos."
+      ]
+    },
+    {
+      "icono": "🚧",
+      "titulo": "INSPECCIÓN Y CONTROL",
+      "descripcion": "Interventoría técnica rigurosa y supervisión en obra.",
+      "detalles": [
+        "Supervisión técnica independiente (STI) y de calidad.",
+        "Interventoría integral de contratos de obras civiles.",
+        "Auditorías en sitio e informes periódicos de avance.",
+        "Ensayos de materiales, recepción y entrega de obra."
+      ]
+    }
+  ]
 }
