@@ -1,4 +1,4 @@
-javascript:Lógica de la Tarjeta Actualizada:script.js
+script.js
 document.addEventListener('DOMContentLoaded', () => {
     
     // DATOS DE RESPALDO COMPLETOS (Evita que la tarjeta se quede bloqueada localmente)

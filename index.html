@@ -27,20 +27,54 @@
             </div>
         </section>
 
-        <!-- SECCIÓN: Video de Presentación Interactiva -->
         <section class="video-seccion">
-            <h2 class="servicios-titulo">VIDEO DE PRESENTACIÓN</h2>
-            <div class="video-contenedor" style="position: relative; background: #111; border-radius: 12px; overflow: hidden; height: 250px; min-height: 250px; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
-                <iframe src="crear_video.html?embed=true" id="iframe-video" title="Presentación Profesional Interactiva" frameborder="0" scrolling="no" allow="autoplay; fullscreen" allowfullscreen style="width: 100%; height: 100%; border: none; display: block; background: #111; overflow: hidden;"></iframe>
-            </div>
-        </section>
-
-        <!-- SECCIÓN: Botones de Contacto Rápido con tus Datos Reales -->
+        
+        <div class="video-contenedor">
+            <video
+                id="video-real"
+                controls
+                preload="metadata"
+                poster="img/logocarmelo.png">
+                <source
+                    src="video/presentacion_carmelo.mp4"
+                    type="video/mp4">
+                Tu navegador no soporta video HTML5.
+            </video>
+        </div>
+        </section> 
+        <!-- SECCIÓN: Botones de Contacto Rápido con tus Datos Reales e Iconos SVG -->
         <div class="contacto-container">
-            <a id="enlace-whatsapp" href="https://wa.me/573122186322" class="btn-contacto btn-whatsapp" target="_blank">WhatsApp</a>
-            <a id="enlace-correo" href="mailto:carmelochavezv@gmail.com" class="btn-contacto btn-email">Correo</a>
-            <a id="enlace-instagram" href="https://instagram.com" class="btn-contacto btn-email" target="_blank">Instagram</a>
-            <a id="enlace-telefono" href="tel:+573122186322" class="btn-contacto btn-telefono">Llamar</a>
+            <a id="enlace-whatsapp" href="https://wa.me/573122186322" class="btn-contacto btn-whatsapp" target="_blank">
+                <!-- Icono de WhatsApp -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
+                    <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.907h.004c4.368 0 7.926-3.559 7.93-7.93a7.9 7.9 0 0 0-2.327-5.646zm-5.607 11.045h-.004c-1.18 0-2.34-.317-3.354-.916l-.24-.142-2.5 1.056.662-2.433-.156-.248a6.56 6.56 0 0 1-1.005-3.475c0-3.623 2.956-6.58 6.582-6.58a6.55 6.55 0 0 1 4.66 1.931 6.55 6.55 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.618-4.969c-.197-.1-.1.197-.197.1-.197-.1-.912-.413-1.638-1.063-.565-.504-.946-1.127-1.057-1.317-.111-.189-.012-.291.087-.39.09-.089.197-.23.296-.346.1-.115.133-.197.197-.33.065-.13.033-.247-.017-.346-.05-.1-.1-.444-.33-.564-.223-.53-.5-.444-.658-.452l-.56-.008c-.197 0-.518.074-.79.37-.272.296-1.037 1.012-1.037 2.47s1.07 2.871 1.218 3.07c.149.198 2.095 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.47-.297z"/>
+                </svg>
+                WhatsApp
+            </a>
+            
+            <a id="enlace-correo" href="mailto:carmelochavezv@gmail.com" class="btn-contacto btn-email">
+                <!-- Icono de Correo -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
+                    <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741zM1 11.105l4.708-2.897L1 5.383z"/>
+                </svg>
+                Correo
+            </a>
+            
+            <a id="enlace-instagram" href="https://instagram.com" class="btn-contacto btn-email" target="_blank">
+                <!-- Icono de Instagram -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
+                    <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.444-.048-3.298c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+                </svg>
+                Instagram
+            </a>
+            
+            <a id="enlace-telefono" href="tel:+573122186322" class="btn-contacto btn-telefono">
+                <!-- Icono de Teléfono -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z"/>
+                </svg>
+                Llamar
+            </a>
         </div>
 
     </div>
@@ -48,10 +82,9 @@
     <!-- 1. Enlace al archivo de lógica JavaScript para la carga asíncrona normal -->
     <script src="script.js"></script>
 
-    <!-- 2. SISTEMA FAIL-SAFE DE EMERGENCIA INTEGRADO (Limpios todos los errores de corte) -->
+    <!-- 2. SISTEMA FAIL-SAFE DE EMERGENCIA INTEGRADO -->
     <script>
         setTimeout(() => {
-            // Si el script.js funcionó bien, habrá declarado window.tarjetaCargada como true
             if (!window.tarjetaCargada) {
                 console.warn("⚠️ Sistema Fail-Safe activado: Cargando datos de respaldo directamente desde el núcleo HTML.");
                 
@@ -111,13 +144,11 @@
                     ]
                 };
 
-                // Renderizamos los textos principales de forma segura
                 const campoNombre = document.getElementById('nombre-usuario');
                 const campoProfesion = document.getElementById('profesion-usuario');
                 if (campoNombre) campoNombre.innerText = datosRespaldo.nombre;
                 if (campoProfesion) campoProfesion.innerText = datosRespaldo.profesion;
 
-                // Renderizamos los enlaces de contacto de forma segura
                 const btnWhatsapp = document.getElementById('enlace-whatsapp');
                 if (btnWhatsapp) btnWhatsapp.href = `https://wa.me/${datosRespaldo.whatsapp.replace(/\+/g, '')}`;
 
@@ -130,7 +161,6 @@
                 const btnInstagram = document.getElementById('enlace-instagram');
                 if (btnInstagram) btnInstagram.href = datosRespaldo.instagram;
 
-                // Renderizamos las cajitas de servicios dinámicos
                 const contenedor = document.getElementById('contenedor-servicios');
                 if (contenedor) {
                     contenedor.innerHTML = '';
@@ -170,7 +200,7 @@
                 }
                 window.tarjetaCargada = true;
             }
-        }, 800); // Espera estratégica de 800ms
+        }, 800);
     </script>
 </body>
 </html>
